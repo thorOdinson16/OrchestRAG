@@ -1,0 +1,42 @@
+{
+  "total_tickets": 29,
+  "processing_time_seconds": 66.08,
+  "tickets_per_second": 0.44,
+  "status_distribution": {
+    "escalated": 13,
+    "replied": 16
+  },
+  "request_type_distribution": {
+    "product_issue": 21,
+    "invalid": 4,
+    "bug": 4
+  },
+  "product_area_distribution": {
+    "account-management": 3,
+    "assessments": 4,
+    "dispute-and-chargeback": 2,
+    "subscriptions-and-payments": 3,
+    "hiring": 1,
+    "getting-started": 1,
+    "interviews": 1,
+    "general": 1,
+    "safeguards": 2,
+    "fraud-protection": 1,
+    "job-search-and-applications": 1,
+    "certifications": 1,
+    "privacy-and-legal": 1,
+    "card-services": 2,
+    "data-and-privacy": 1,
+    "security": 2,
+    "api-and-integrations": 1,
+    "claude-for-education": 1
+  },
+  "safety_blocks": 3,
+  "low_confidence_escalations": 0,
+  "llm_calls": 26,
+  "llm_successes": 26,
+  "llm_failures": 0,
+  "api_errors": 0,
+  "average_chunks_retrieved": 6.5,
+  "average_top_bm25_score": 46.16
+}
